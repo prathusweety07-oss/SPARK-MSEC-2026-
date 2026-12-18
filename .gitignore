@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+**/venv/
+**/.venv/
+__pycache__/
+*.pyc
+spark.db
+.cursor/
+**/powershell.cmd
+**/uploads/*
+!**/uploads/.gitkeep
+**/static/uploads/*
+!**/static/uploads/.gitkeep
+
+

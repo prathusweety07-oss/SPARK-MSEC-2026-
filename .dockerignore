@@ -1,0 +1,17 @@
+.git
+.gitignore
+.cursor/
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/venv
+**/.venv
+**/.env
+**/.env.*
+!**/.env.example
+**/spark.db
+**/uploads/*
+!**/uploads/.gitkeep
+**/static/uploads/*
+!**/static/uploads/.gitkeep
